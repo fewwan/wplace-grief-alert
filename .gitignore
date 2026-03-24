@@ -1,0 +1,9 @@
+/.idea/
+/.vscode/
+/.env
+/docker-compose.yml
+/overlays/
+/wplace-grief-alert
+/wplace-grief-alert.exe
+/main
+/main.exe

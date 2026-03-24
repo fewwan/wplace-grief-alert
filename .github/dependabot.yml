@@ -1,0 +1,45 @@
+version: 2
+
+updates:
+    # Go modules
+    -   package-ecosystem: 'github-actions'
+        directory: '/'
+        schedule:
+            interval: 'weekly'
+        groups:
+            actions:
+                patterns:
+                    - '*'
+                update-types:
+                    - patch
+                    - minor
+
+    # GitHub Actions
+    -   package-ecosystem: 'gomod'
+        directory: '/'
+        schedule:
+            interval: 'weekly'
+        groups:
+            patches:
+                patterns:
+                    - '*'
+                update-types:
+                    - patch
+            minor:
+                patterns:
+                    - '*'
+                update-types:
+                    - minor
+
+    # Docker (Dockerfile base images)
+    -   package-ecosystem: 'docker'
+        directory: '/'
+        schedule:
+            interval: 'weekly'
+        groups:
+            docker:
+                patterns:
+                    - '*'
+                update-types:
+                    - patch
+                    - minor
